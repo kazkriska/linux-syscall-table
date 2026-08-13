@@ -4975,3 +4975,9 @@
   </tr>
 
 </table>
+
+
+---
+
+> Abstracted from: https://filippo.io/linux-syscall-table/ 
+> Credit: @FiloSottile
